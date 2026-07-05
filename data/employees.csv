@@ -1,0 +1,18 @@
+emp_id,name,department,salary,city
+101,Raj,IT,55000,Delhi
+102,Aman,HR,42000,Mumbai
+103,Priya,Finance,65000,Kolkata
+104,Neha,it,70000,Bangalore
+105,Rohit,Sales,48000,    Delhi
+106,Sneha,Finance,,Mumbai
+107,Arjun,HR,39000,Chennai
+108,Meera,It,68000,Hyderabad
+109,Vikram,Sales,51000,Pune
+110,Anjali,Marketing,46000,Kolkata
+111,Karan,IT,59000,        Delhi
+112,Pooja,Finance,76000,Mumbai
+113,Aditya,Sales,53000,Bangalore
+114,Riya,HR,41000,Hyderabad
+115,Manish,IT,61000,Pune
+101,Raj,IT,55000,Delhi
+101,Raj,IT,55000,Delhi
